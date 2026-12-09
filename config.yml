@@ -1,0 +1,5 @@
+base_url: https://demo.yabdab.com/
+browser:
+  headless: false
+reset_test:
+  timeout: 15
